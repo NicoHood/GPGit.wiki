@@ -1,4 +1,8 @@
-# 
+# Index
+
+* [core]
+  * [x] [bash](#bash)
+  * [ ] linux
 
 ## [core]
 | Check | package + url  | gpg + algorithm + url | hash + algorithm + url | upstream url | upstream ticket | Download Server Version | Extra |  |  |  |  |
