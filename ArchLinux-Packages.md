@@ -1,8 +1,21 @@
+# How to add
+
+
+### template
+* [ ] [Upstream URL]()
+* [ ] [Upstream Ticket]()
+* [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
+* [ ] Hash:
+* [ ] Https
+* [ ] Server Verion: - Date: -
+
 # Index
 
 * [core]
   * [x] [bash](#bash)
   * [ ] linux
+
+# Packages
 
 ## [core]
 | Check | package + url  | gpg + algorithm + url | hash + algorithm + url | upstream url | upstream ticket | Download Server Version | Extra |  |  |  |  |
