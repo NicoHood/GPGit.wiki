@@ -1,10 +1,14 @@
+Notes may contain:
+* Link to bugreports
+* Security issues such as full git hashes
+
 ### [core]
 * [x] [bash](Packages#bash) - [Arch](https://www.archlinux.org/packages/?sort=&q=bash)
 * [ ] [linux](Packages#linux) - [Arch](https://www.archlinux.org/packages/?sort=&q=linux)
 
-| OK | Package | GPG | HASH | Reproduceable | Notes |
-|-----------------|-------------------------|-----|--------|---------------|-------|
-| [NO](https://www.archlinux.org/packages/?sort=&q=bash) | [bash](Packages#bash) | OK | MD5 | NA | - |
+| OK | Package | GPG | HASH | HTTPS | Reproduceable | Notes |
+|-----------------|-------------------------|-----|--------|-------|---------------|-------|
+| [NO](https://www.archlinux.org/packages/?sort=&q=bash) | [bash](Packages#bash) | OK | MD5 | OK | NA | No https upstream URL |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
