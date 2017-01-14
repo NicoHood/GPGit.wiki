@@ -7,8 +7,9 @@ Please add packages in an alphabetic order. If you update any information make s
 * [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
 * [ ] Hash:
 * [ ] HTTPS
-* [ ] Server Version: - Date: -
-* [x] Last checked: 
+* [ ] Server Version:
+* Notes: 
+* Last checked: 
 
 ---
 
