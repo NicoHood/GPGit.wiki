@@ -21,15 +21,50 @@ You can use the template below to add new entries.
 
 # Index
 * [A](#a)
+* [B](#a)
 
 ## A
 
 ### [acl](https://savannah.nongnu.org/projects/acl)
 * [x] GPG: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
 * [ ] Hash:
-* [x] HTTPS: Gandi
+* [] HTTPS: Gandi
 * [ ] Server Version: Apache/2.2.16 (Debian)
 * [Download URL](https://download.savannah.gnu.org/releases/acl/)
 * Upstream Ticket
+* Notes: download.savannah.gnu.org redirects to HTTP and outdated servers!
+* Last checked: 1/13/17
+
+### [attr](https://savannah.nongnu.org/projects/attr)
+* [ ] GPG: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
+* [ ] Hash:
+* [] HTTPS: Gandi
+* [ ] Server Version: Apache/2.2.16 (Debian)
+* [Download URL](https://download.savannah.gnu.org/releases/attr/)
+* Upstream Ticket
+* Notes: download.savannah.gnu.org redirects to HTTP and outdated servers!
+* Last checked: 1/13/17
+
+### [autoconf](https://www.gnu.org/software/autoconf/autoconf.html)
+* [ ] GPG: [71C2CC22B1C4602927D2F3AAA7A16B4A2527436A](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x71C2CC22B1C4602927D2F3AAA7A16B4A2527436A) 
+* [ ] Hash:
+* [x] HTTPS: Let's Encrypt
+* [ ] Server Version: Apache/2.4.7 (Trisquel_GNU/Linux)
+* [Download URL](https://ftp.gnu.org/gnu/autoconf/)
+* Upstream Ticket
 * Notes:
 * Last checked: 1/13/17
+
+## B
+
+### [b43-fwcutter](http://wireless.kernel.org/en/users/Drivers/b43)
+* [ ] GPG: [757FAB7CED1814AE15B4836E5FB027474203454C](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x757FAB7CED1814AE15B4836E5FB027474203454C) 
+* [ ] Hash:
+* [ ] HTTPS:
+* [ ] Server Version: Apache/2.4.10
+* [Download URL](http://bues.ch/b43/fwcutter/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/13/17
+
+
