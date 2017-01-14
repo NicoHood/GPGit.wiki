@@ -16,7 +16,7 @@ Please add packages in an alphabetic order. If you update any information make s
 * [x] [Upstream URL](https://savannah.nongnu.org/projects/acl)
 * [ ] [Upstream Ticket]()
 * [x] [Download URL](https://download.savannah.gnu.org/releases/acl/)
-* [x] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
+* [x] PGP: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
 * [ ] Hash:
 * [x] HTTPS
 * [ ] Server Version: Apache/2.2.16 (Debian)
