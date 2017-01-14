@@ -6,6 +6,7 @@
 * Use upstream hashes
 * Use sha512 hashes
 * Use https (also for git: git+https://)
+* [Reproduceable builds](https://reproducible-builds.org/)
 * Update the package information for [your distribution](home#distributions)
 
 ### General Recommendations
