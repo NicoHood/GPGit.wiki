@@ -5,6 +5,12 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 * [apache 2.2](https://httpd.apache.org/security/vulnerabilities_22.html)
 * [nginx](https://nginx.org/en/security_advisories.html)
 
+Why we don't consider <1024bit (DSA) as valid GPG:
+* [Dealing with weakness in SHA-1](https://lwn.net/Articles/337745/)
+* [HOWTO prep for migration off of SHA-1 in OpenPGP](https://debian-administration.org/users/dkg/weblog/48)
+
+
+
 You can use the template below to add new entries.
 
 ### [template]()
@@ -68,7 +74,7 @@ You can use the template below to add new entries.
 * Last checked: 1/13/17
 
 ### [bash](https://www.gnu.org/software/bash)
-* [x] GPG: [7C0135FB088AAF6C66C650B9BB5869F064EA74AB](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x7C0135FB088AAF6C66C650B9BB5869F064EA74AB) 
+* [ ] GPG: [7C0135FB088AAF6C66C650B9BB5869F064EA74AB](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x7C0135FB088AAF6C66C650B9BB5869F064EA74AB) **WEAK**
 * [ ] Hash:
 * [x] HTTPS: Let's Encrypt
 * [ ] Server Version: Apache/2.4.7 (Trisquel_GNU/Linux)
