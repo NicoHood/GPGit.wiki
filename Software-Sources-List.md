@@ -103,6 +103,17 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/13/17
 
+### [bridge-utils](https://www.linuxfoundation.org/collaborate/workgroups/networking/bridge)
+* [ ] GPG: [9F6FC345B05BE7E766B83C8F80A77F6095CDE47E](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x9F6FC345B05BE7E766B83C8F80A77F6095CDE47E) 
+* [x] Hash: SHA256
+* [x] HTTPS: Gandi
+* [ ] Server Version: nginx
+* [Download URL](https://www.kernel.org/pub/linux/utils/net/bridge-utils/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/14/17
+
+
 ---
 
 ## TODO
