@@ -1,6 +1,8 @@
-Notes may contain:
-* Link to bugreports
-* Security issues such as full git hashes
+Notes may contain additional information such as:
+* Link to bug reports
+* Short git hashes
+* No https upstream URL
+* Other security issues
 
 ### [core]
 * [x] [bash](Packages#bash) - [Arch](https://www.archlinux.org/packages/?sort=&q=bash)
