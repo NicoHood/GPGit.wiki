@@ -3,6 +3,7 @@ Please add packages in an alphabetic order. You can use the following template:
 ### template
 * [ ] [Upstream URL]()
 * [ ] [Upstream Ticket]()
+* [ ] [Download URL]()
 * [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
 * [ ] Hash:
 * [ ] HTTPS
