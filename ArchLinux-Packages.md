@@ -43,10 +43,10 @@ Notes may **not** contain redundant information that can be found in the [softwa
 * HTTPS information
 * Upstream hash available
 
-### sample
+### template
 | OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
 |-----------------|-------------------------|-----|--------|-------|---------------|-------|
-| [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/acl) | [acl](Software-Sources-List#acl) | OK | SHA256 | OK | NA | HTTPS broken upstream, no hash upstream |
+| [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/template) | [template](Software-Sources-List#template) | **NO** | SHA256 | OK | NA | **Short git hash** |
 
 ## Packages
 
