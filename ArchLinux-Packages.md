@@ -1,7 +1,7 @@
 Notes may contain additional information such as:
 * Link to bug reports
 * Short git hashes
-* No https upstream URL
+* HTTPS upstream URL available
 * Other security issues
 
 ### [core]
@@ -10,7 +10,7 @@ Notes may contain additional information such as:
 
 | OK | Package | GPG | HASH | HTTPS | Reproduceable | Notes |
 |-----------------|-------------------------|-----|--------|-------|---------------|-------|
-| [NO](https://www.archlinux.org/packages/?sort=&q=bash) | [bash](Packages#bash) | OK | MD5 | OK | NA | No https upstream URL |
+| [NO](https://www.archlinux.org/packages/?sort=&q=bash) | [bash](Packages#bash) | OK | MD5 | OK | NA | HTTPS upstream URL available |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
