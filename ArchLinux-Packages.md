@@ -12,7 +12,9 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 * Name links to the entry in the [software sources list](Software-Sources-List#template)
 
 ### GPG
-* Valid options: OK|NO|WEAK|Available
+* Valid options: OK|NO|WEAK|Available|MULTI
+* MULTI is used when multiple keys are available
+* OK|WEAK indicates the weakest security of multiple keys
 
 ### HASH
 * Valid options: MD5|SHA1|SHA256|SHA384|SHA512|Available
