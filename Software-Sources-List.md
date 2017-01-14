@@ -33,11 +33,3 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 * [ ] HTTPS
 * [ ] Server Version: - Date: -
 * [x] Last checked: 
-
-### linux
-* [ ] [Upstream Ticket]()
-* [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
-* [ ] Hash:
-* [ ] HTTPS
-* [ ] Server Version: - Date: -
-* [x] Last checked: 
