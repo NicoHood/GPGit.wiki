@@ -68,7 +68,7 @@ You can use the template below to add new entries.
 * [ ] Hash:
 * [x] HTTPS: Let's Encrypt
 * [ ] Server Version: Apache/2.4.10
-* [Download URL](http://bues.ch/b43/fwcutter/)
+* [Download URL](https://bues.ch/b43/fwcutter/)
 * Upstream Ticket
 * Notes:
 * Last checked: 1/13/17
