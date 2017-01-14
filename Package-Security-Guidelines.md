@@ -6,4 +6,4 @@
 * Use upstream hashes
 * Use sha512 hashes
 * Use https (also for git: git+https://)
-* Update the package information for [your distribution](wiki#distributions)
+* Update the package information for [your distribution](home#distributions)
