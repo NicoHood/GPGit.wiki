@@ -15,6 +15,7 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 * Valid options: OK|NO|WEAK|AVAIL|MULTI
 * MULTI is used when multiple keys are available
 * OK|WEAK indicates the weakest security of multiple keys
+* RSA 1024 keys are considered **WEAK**
 
 ### HASH
 * Valid options: MD5|SHA1|SHA256|SHA384|SHA512|AVAIL
