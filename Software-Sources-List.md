@@ -6,7 +6,7 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 * [nginx](https://nginx.org/en/security_advisories.html)
 
 ### [template]()
-* [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
+* [ ] GPG: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
 * [ ] Hash Algorithm:
 * [ ] HTTPS
 * [ ] Server Version:
@@ -23,7 +23,7 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 ## A
 
 ### [acl](https://savannah.nongnu.org/projects/acl)
-* [x] PGP: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
+* [x] GPG: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
 * [ ] Hash:
 * [x] HTTPS
 * [ ] Server Version: Apache/2.2.16 (Debian)
