@@ -12,20 +12,24 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 * Name links to the entry in the [software sources list](Software-Sources-List#template)
 
 ### GPG
-* Valid options: OK|NO|WEAK|Available|MULTI
+* Valid options: OK|NO|WEAK|AVAIL|MULTI
 * MULTI is used when multiple keys are available
 * OK|WEAK indicates the weakest security of multiple keys
 
 ### HASH
-* Valid options: MD5|SHA1|SHA256|SHA384|SHA512|Available
+* Valid options: MD5|SHA1|SHA256|SHA384|SHA512|AVAIL
 * Multiple hashes are possible, separated with a pipe "|"
 * Available indicates that an upstream hash is available and not used.
 * MD5 and SHA1 is considered to be insecure and so **marked**
+* Sha256 or better is considered to be secure (upstream or not)
+* Upstream hashes should be prefixed with an "u" e.g. "uSHA512"
 
 ### HTTPS
-* Valid options: OK|NO|Available|Partly
+* Valid options: OK|NO|WEAK|AVAIL|MULTI
 * HTTPS refers to the source downloads
 * Insecure upstream URLs should be added to Notes
+* MULTI is used when multiple source servers are used
+* OK|WEAK indicates the weakest security of multiple servers
 
 ### Reproducible
 * Valid options: OK|NO|NA
