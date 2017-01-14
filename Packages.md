@@ -2,10 +2,10 @@ Please add packages in an alphabetic order. If you update any information make s
 
 ### template
 * [ ] [Upstream URL]()
-* [ ] [Upstream Ticket]()
+* [ ] Upstream Ticket
 * [ ] [Download URL]()
 * [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
-* [ ] Hash:
+* [ ] Hash Algorithm:
 * [ ] HTTPS
 * [ ] Server Version:
 * Notes: 
