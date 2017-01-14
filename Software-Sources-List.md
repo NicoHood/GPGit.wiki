@@ -16,7 +16,7 @@ You can use the template below to add new entries.
 ### [template]()
 * [ ] GPG: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
 * [ ] Hash:
-* [ ] HTTPS:
+* [ ] HTTPS: [Grade X](https://www.ssllabs.com/ssltest/analyze.html?d=)
 * [ ] Server Version:
 * [Download URL]()
 * Upstream Ticket
