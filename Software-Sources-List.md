@@ -82,3 +82,13 @@ You can use the template below to add new entries.
 * Upstream Ticket
 * Notes:
 * Last checked: 1/13/17
+
+### [binutils](https://www.gnu.org/software/binutils)
+* [ ] GPG: [EAF1C276A747E9ED86210CBAC3126D3B4AE55E93](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0xEAF1C276A747E9ED86210CBAC3126D3B4AE55E93) **WEAK**
+* [ ] Hash:
+* [x] HTTPS: Let's Encrypt
+* [ ] Server Version: Apache/2.4.7 (Trisquel_GNU/Linux)
+* [Download URL](https://ftp.gnu.org/gnu/binutils/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/13/17
