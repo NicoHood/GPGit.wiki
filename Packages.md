@@ -6,7 +6,7 @@ Please add packages in an alphabetic order. You can use the following template:
 * [ ] PGP: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
 * [ ] Hash:
 * [ ] Https
-* [ ] Server Version: -
+* [ ] Server Version:
 * [x] Last checked: 
 
 ---
