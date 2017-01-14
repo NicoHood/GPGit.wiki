@@ -1,26 +1,24 @@
 Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
 
-### sample
-| OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
-|-----------------|-------------------------|-----|--------|-------|---------------|-------|
-| [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/acl) | [acl](Software-Sources-List#acl) | OK | SHA256 | OK | NA | HTTPS broken upstream, no hash upstream |
-
 ## Layout
 
 ### OK/Status
-* Valid options: OK|NO|PARTLY
+* Valid options: OK|NO
 * Okay determines that GPG and https are used and the hash is sha256 at a minimum. No other security issue occurs (Weak GPG key, short git hashes)
+* Link to the PKGBUILD
 
 ### Package
 * Exact name of the package in ArchLinux
 * Name links to the entry in the [software sources list](Software-Sources-List#template)
 
 ### GPG
-* Valid options: OK|NO|Available
+* Valid options: OK|NO|WEAK|Available
 
 ### HASH
-* Valid options: MD5|SHA1|SHA256|SHA384|SHA512
+* Valid options: MD5|SHA1|SHA256|SHA384|SHA512|Available
 * Multiple hashes are possible, separated with a pipe "|"
+* Available indicates that an upstream hash is available and not used.
+* MD5 and SHA1 is considered to be insecure and so **marked**
 
 ### HTTPS
 * Valid options: OK|NO|Available|Partly
@@ -42,6 +40,11 @@ Notes may **not** contain redundant information that can be found in the [softwa
 * Information already tracked in the first columns
 * HTTPS information
 * Upstream hash available
+
+### sample
+| OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
+|-----------------|-------------------------|-----|--------|-------|---------------|-------|
+| [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/acl) | [acl](Software-Sources-List#acl) | OK | SHA256 | OK | NA | HTTPS broken upstream, no hash upstream |
 
 ## Packages
 
