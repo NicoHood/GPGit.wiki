@@ -1,6 +1,6 @@
 Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
 
-## Layout
+## Contribution Guidelines
 
 ### OK/Status
 * Valid options: OK|NO
@@ -21,7 +21,7 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 * Valid options: MD5|SHA1|SHA256|SHA384|SHA512|AVAIL
 * Multiple hashes are possible, separated with a pipe "|"
 * Available indicates that an upstream hash is available and not used.
-* MD5 and SHA1 is considered to be **WEAK**
+* MD5 and SHA1 are considered to be **WEAK**
 * Sha256 or better is considered to be secure (upstream or not)
 * Upstream hashes should be prefixed with an "u" e.g. "uSHA512"
 
@@ -48,12 +48,13 @@ Notes may **not** contain redundant information that can be found in the [softwa
 * HTTPS information
 * Upstream hash available
 
-### template
+## template
+### [Repository]
 | OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
 |-----------------|-------------------------|-----|--------|-------|---------------|-------|
 | [**NO**](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/template) | [template](Software-Sources-List#template) | **NO** | SHA256 | OK | NA | **Short git hash** |
 
-## Packages
+## Archlinux Packages
 
 ### [core]
 | OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
