@@ -21,7 +21,7 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 * Valid options: MD5|SHA1|SHA256|SHA384|SHA512|AVAIL
 * Multiple hashes are possible, separated with a pipe "|"
 * Available indicates that an upstream hash is available and not used.
-* MD5 and SHA1 is considered to be insecure and so **marked**
+* MD5 and SHA1 is considered to be **WEAK**
 * Sha256 or better is considered to be secure (upstream or not)
 * Upstream hashes should be prefixed with an "u" e.g. "uSHA512"
 
