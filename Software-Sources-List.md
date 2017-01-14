@@ -92,3 +92,13 @@ You can use the template below to add new entries.
 * Upstream Ticket
 * Notes:
 * Last checked: 1/13/17
+
+### [bison](https://www.gnu.org/software/bison)
+* [ ] GPG: [7DF84374B1EE1F9764BBE25D0DDCAA3278D5264E](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x7DF84374B1EE1F9764BBE25D0DDCAA3278D5264E) **WEAK**
+* [ ] Hash:
+* [x] HTTPS: Let's Encrypt
+* [ ] Server Version: Apache/2.4.7 (Trisquel_GNU/Linux)
+* [Download URL](https://ftp.gnu.org/gnu/binutils/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/13/17
