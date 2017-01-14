@@ -12,7 +12,7 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 * [ ] Server Version:
 * [Download URL]()
 * Upstream Ticket
-* Notes: -
+* Notes:
 * Last checked: 
 
 ---
