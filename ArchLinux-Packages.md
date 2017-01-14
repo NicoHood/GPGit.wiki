@@ -13,6 +13,7 @@ Please add packages in an alphabetic order. Notes may contain additional informa
 | [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/b43-fwcutter) | [b43-fwcutter](Software-Sources-List#b43-fwcutter) | **NO** | **MD5** | NA | NA | PKGBUILD doesn't use GPG, upstream doesn't have HTTPS |
 | [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/bash) | [bash](Software-Sources-List#bash) | **WEAK** | **MD5** | OK | NA | [PKGBUILD doesn't use HTTPS for url](https://bugs.archlinux.org/task/52538) |
 | [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/binutils) | [binutils](Software-Sources-List#binutils) | **NO** | **SKIP** | **NO** | NA | [PKGBUILD is pwned - "WONTFIX".](https://bugs.archlinux.org/task/49979) |
+| [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/bison) | [bison](Software-Sources-List#bison) | **WEAK** | **MD5** | **NO** | NA |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 
