@@ -1,4 +1,4 @@
-Notes may contain additional information such as:
+Please add packages in an alphabetic order. Notes may contain additional information such as:
 * Link to bug reports
 * Short git hashes
 * HTTPS upstream URL available
