@@ -145,12 +145,12 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/14/17
 
-### [coreutils](https://www.gnu.org/software/coreutils/coreutils.html)
-* [x] GPG: 6C37DC12121A5006BC1DB804DF6FD971306037D9[](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x6C37DC12121A5006BC1DB804DF6FD971306037D9)
+### [cracklib](https://github.com/cracklib/cracklib/)
+* [ ] GPG:
 * [ ] Hash:
-* [x] HTTPS: Let's Encrypt [Grade A](https://www.ssllabs.com/ssltest/analyze.html?d=ftp.gnu.org&latest)
-* [ ] Server Version: Apache/2.4.7 (Trisquel_GNU/Linux)
-* [Download URL](https://ftp.gnu.org/gnu/coreutils/)
+* [x] HTTPS: DigiCert Inc. [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=github.com)
+* [ ] Server Version: GitHub.com
+* [Download URL](https://github.com/cracklib/cracklib/releases)
 * Upstream Ticket
 * Notes:
 * Last checked: 1/14/17
