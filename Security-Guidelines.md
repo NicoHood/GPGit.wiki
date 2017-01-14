@@ -3,7 +3,7 @@
 * Refuse to add new packages unless security standards are met
 * Check the [package](Packages) entry for [correctness](https://github.com/NicoHood/gpgit/issues)
 * Use GPG signatures (.asc, .sig, .sign, gpg)
-* Use [full fingerprints](https://lkml.org/lkml/2016/8/15/445) and git hashes
+* Use [full fingerprints](https://lkml.org/lkml/2016/8/15/445) and full git hashes
 * Use upstream hashes
 * Use sha512 hashes
 * Use https downloads (also for git: git+https://)
