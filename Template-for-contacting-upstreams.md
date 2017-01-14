@@ -27,6 +27,9 @@ It is not only a shell script that automates the process of creating new signed
 git releases with GPG but also comes with this step-by-step readme guide for
 learning how to use GPG.
 
+This issue will be tracked in the
+[GPGit Software Sources List](https://github.com/NicoHood/gpgit/wiki/Software-Sources-List).
+
 **Additional Information:**
 * https://github.com/NicoHood/gpgit
 * https://help.github.com/categories/gpg/
