@@ -28,7 +28,7 @@ You can use the template below to add new entries.
 ### [acl](https://savannah.nongnu.org/projects/acl)
 * [x] GPG: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
 * [ ] Hash:
-* [] HTTPS: Gandi
+* [ ] HTTPS: Gandi
 * [ ] Server Version: Apache/2.2.16 (Debian)
 * [Download URL](https://download.savannah.gnu.org/releases/acl/)
 * Upstream Ticket
@@ -38,7 +38,7 @@ You can use the template below to add new entries.
 ### [attr](https://savannah.nongnu.org/projects/attr)
 * [ ] GPG: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
 * [ ] Hash:
-* [] HTTPS: Gandi
+* [ ] HTTPS: Gandi
 * [ ] Server Version: Apache/2.2.16 (Debian)
 * [Download URL](https://download.savannah.gnu.org/releases/attr/)
 * Upstream Ticket
