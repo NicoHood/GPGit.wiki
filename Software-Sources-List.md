@@ -67,4 +67,12 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/13/17
 
-
+### [bash](https://www.gnu.org/software/bash)
+* [x] GPG: [7C0135FB088AAF6C66C650B9BB5869F064EA74AB](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x7C0135FB088AAF6C66C650B9BB5869F064EA74AB) 
+* [ ] Hash:
+* [x] HTTPS: Let's Encrypt
+* [ ] Server Version: Apache/2.4.7 (Trisquel_GNU/Linux)
+* [Download URL](https://ftp.gnu.org/gnu/bash/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/13/17
