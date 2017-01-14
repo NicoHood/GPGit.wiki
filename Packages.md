@@ -7,7 +7,7 @@ Please add packages in an alphabetic order. You can use the following template:
 * [ ] Hash:
 * [ ] Https
 * [ ] Server Verion: - Date: -
-* [x] Last check: 
+* [x] Last checked: 
 
 ---
 
