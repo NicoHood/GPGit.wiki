@@ -66,7 +66,7 @@ You can use the template below to add new entries.
 ### [b43-fwcutter](http://wireless.kernel.org/en/users/Drivers/b43)
 * [x] GPG: [757FAB7CED1814AE15B4836E5FB027474203454C](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x757FAB7CED1814AE15B4836E5FB027474203454C) 
 * [ ] Hash:
-* [ ] HTTPS:
+* [x] HTTPS: Let's Encrypt
 * [ ] Server Version: Apache/2.4.10
 * [Download URL](http://bues.ch/b43/fwcutter/)
 * Upstream Ticket
