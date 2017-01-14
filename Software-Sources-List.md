@@ -1,4 +1,4 @@
-Please add packages in an alphabetic order. If you update any information make sure to also change the date (MM/DD/YYYY) in the last entry. You can use the template below to add new entries.
+Please add packages in an alphabetic order. If you update any information make sure to also change the date (MM/DD/YYYY) in the last entry. Only add **complete data sets**. You can use the template below to add new entries.
 
 You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the server version, then check if a server is vulnerable:
 * [apache 2.4](https://httpd.apache.org/security/vulnerabilities_24.html)
