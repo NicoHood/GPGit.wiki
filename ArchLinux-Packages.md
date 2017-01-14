@@ -1,8 +1,49 @@
-Please add packages in an alphabetic order. Notes may contain additional information such as:
+Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
+
+### sample
+| OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
+|-----------------|-------------------------|-----|--------|-------|---------------|-------|
+| [NO](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/acl) | [acl](Software-Sources-List#acl) | OK | SHA256 | OK | NA | HTTPS broken upstream, no hash upstream |
+
+## Layout
+
+### OK/Status
+* Valid options: OK|NO|PARTLY
+* Okay determines that GPG and https are used and the hash is sha256 at a minimum. No other security issue occurs (Weak GPG key, short git hashes)
+
+### Package
+* Exact name of the package in ArchLinux
+* Name links to the entry in the [software sources list](Software-Sources-List#template)
+
+### GPG
+* Valid options: OK|NO|Available
+
+### HASH
+* Valid options: MD5|SHA1|SHA256|SHA384|SHA512
+* Multiple hashes are possible, separated with a pipe "|"
+
+### HTTPS
+* Valid options: OK|NO|Available|Partly
+* HTTPS refers to the source downloads
+* Insecure upstream URLs should be added to Notes
+
+### Reproducible
+* Valid options: OK|NO|NA
+* Tracks the current progress of the package being reproducible
+
+### Notes
+Notes may contain additional information such as:
 * Link to bug reports
 * Short git hashes
-* HTTPS upstream URL available
+* HTTPS upstream (not source) URL available
 * Other security issues
+
+Notes may **not** contain redundant information that can be found in the [software sources list](Software-Sources-List) such as:
+* Information already tracked in the first columns
+* HTTPS information
+* Upstream hash available
+
+## Packages
 
 ### [core]
 | OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
