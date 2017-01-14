@@ -38,7 +38,7 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 
 ### Notes
 Notes may contain additional information such as:
-* Link to bug reports
+* Link to bug reports (create if not existent)
 * Short git hashes
 * HTTPS upstream (not source) URL available
 * Other security issues
