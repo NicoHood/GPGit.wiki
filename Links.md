@@ -19,4 +19,4 @@
 * [Nginx-Exploit-Deb-Root-PrivEsc-CVE-2016-1247](https://legalhackers.com/advisories/Nginx-Exploit-Deb-Root-PrivEsc-CVE-2016-1247.html)
 
 ### Progress
-* [Sourceforge https downloads](https://github.com/arduino/Arduino/pull/5772#issuecomment-272568017)
+* [SourceForge HTTPS downloads](https://github.com/arduino/Arduino/pull/5772#issuecomment-272568017)
