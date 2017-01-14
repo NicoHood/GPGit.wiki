@@ -6,7 +6,7 @@
 * Use [full fingerprints](https://lkml.org/lkml/2016/8/15/445) and git hashes
 * Use upstream hashes
 * Use sha512 hashes
-* Use https (also for git: git+https://)
+* Use https downloads (also for git: git+https://)
 * Use strong compressed packages if available
 * [Reproduceable builds](https://reproducible-builds.org/)
 * Update the package information for [your distribution](home#distributions)
