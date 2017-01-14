@@ -7,7 +7,7 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 
 ### [template]()
 * [ ] GPG: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
-* [ ] Hash Algorithm:
+* [ ] Hash:
 * [ ] HTTPS
 * [ ] Server Version:
 * [Download URL]()
@@ -24,7 +24,7 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 
 ### [acl](https://savannah.nongnu.org/projects/acl)
 * [x] GPG: [600CD204FBCEA418BD2CA74F154343260542DF34](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x600CD204FBCEA418BD2CA74F154343260542DF34) 
-* [ ] Hash:
+* [ ] Hash: -
 * [x] HTTPS
 * [ ] Server Version: Apache/2.2.16 (Debian)
 * [Download URL](https://download.savannah.gnu.org/releases/acl/)
