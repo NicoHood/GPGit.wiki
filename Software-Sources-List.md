@@ -20,8 +20,8 @@ You can use the template below to add new entries.
 ---
 
 # Index
-* [A](#a)
-* [B](#a)
+* [A](##A)
+* [B](##B)
 
 ## A
 
