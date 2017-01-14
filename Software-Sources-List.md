@@ -1,4 +1,4 @@
-Please add packages in an alphabetic order. You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the server version. If you update any information make sure to also change the date in the last entry. You can use the following template:
+Please add packages in an alphabetic order. You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the server version. If you update any information make sure to also change the date (MM/DD/YYYY) in the last entry. You can use the following template:
 
 ### template
 * [ ] [Upstream URL]()
