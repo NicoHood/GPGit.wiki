@@ -5,6 +5,8 @@ You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the 
 * [apache 2.2](https://httpd.apache.org/security/vulnerabilities_22.html)
 * [nginx](https://nginx.org/en/security_advisories.html)
 
+Also check the [https quality of the webserver](https://www.ssllabs.com/ssltest/).
+
 Why we don't consider <1024bit (DSA) as valid GPG:
 * [Dealing with weakness in SHA-1](https://lwn.net/Articles/337745/)
 * [HOWTO prep for migration off of SHA-1 in OpenPGP](https://debian-administration.org/users/dkg/weblog/48)
