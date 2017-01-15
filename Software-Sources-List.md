@@ -129,7 +129,7 @@ You can use the template below to add new entries.
 * [ ] HTTPS:
 * [ ] Server Version: Apache/2.2.15 (CentOS)
 * [Download URL](http://www.bzip.org)
-* Upstream Ticket
+* Upstream Ticket: Email to julian@bzip.org (NicoHood)
 * Notes:
 * Last checked: 1/14/17
 
