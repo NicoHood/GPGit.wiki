@@ -165,6 +165,16 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/14/17
 
+### [cronie](https://fedorahosted.org/cronie/)
+* [ ] GPG:
+* [ ] Hash:
+* [x] HTTPS: DigiCert Inc [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=fedorahosted.org)
+* [ ] Server Version: Apache/2.2.15 (Red Hat)
+* [Download URL](https://fedorahosted.org/releases/c/r/cronie/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/14/17
+
 ---
 
 ## TODO
