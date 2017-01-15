@@ -128,7 +128,7 @@ You can use the template below to add new entries.
 * [ ] Hash: MD5
 * [ ] HTTPS:
 * [ ] Server Version: Apache/2.2.15 (CentOS)
-* [Download URL](http://www.bzip.org)
+* [Download URL](http://www.bzip.org/downloads.html)
 * Upstream Ticket: Email to julian@bzip.org (NicoHood)
 * Notes:
 * Last checked: 1/14/17
