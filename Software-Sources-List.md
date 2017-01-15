@@ -175,6 +175,17 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/14/17
 
+### [cryptsetup](https://www.kernel.org/pub/linux/utils/cryptsetup/)
+* [x] GPG: [2A2918243FDE46648D0686F9D9B0577BD93E98FC](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x2A2918243FDE46648D0686F9D9B0577BD93E98FC)
+* [x] Hash: SHA256
+* [x] HTTPS: Gandi [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=kernel.org)
+* [ ] Server Version: nginx
+* [Download URL](https://www.kernel.org/pub/linux/utils/cryptsetup/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/14/17
+
+
 ---
 
 ## TODO
