@@ -151,7 +151,7 @@ You can use the template below to add new entries.
 * [x] HTTPS: DigiCert Inc. [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=github.com)
 * [ ] Server Version: GitHub.com
 * [Download URL](https://github.com/cracklib/cracklib/releases)
-* Upstream Ticket
+* [Upstream Ticket](https://github.com/cracklib/cracklib/issues/11)
 * Notes:
 * Last checked: 1/14/17
 
