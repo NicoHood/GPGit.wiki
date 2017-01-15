@@ -155,6 +155,16 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/14/17
 
+### [crda](https://wireless.kernel.org/en/developers/Regulatory/CRDA)
+* [x] GPG: [E4053F8D0E7C4B9A0A20AB27DC553250F8FE7407](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0xE4053F8D0E7C4B9A0A20AB27DC553250F8FE7407)
+* [x] Hash: SHA256
+* [x] HTTPS: Gandi [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=kernel.org)
+* [ ] Server Version: nginx
+* [Download URL](https://kernel.org/pub/software/network/crda/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/14/17
+
 ---
 
 ## TODO
