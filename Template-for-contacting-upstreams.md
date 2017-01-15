@@ -1,6 +1,7 @@
 If you try to contact an upstream source about missing GPG signatures you can
 use this template. It will give them an overview of the importance of GPG, the
-required steps to do and how they can be accomplished.
+required steps to do and how they can be accomplished. You can add this
+template to [your Github account](https://github.com/settings/replies).
 
 ```
 GPG signatures for source validation
