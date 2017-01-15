@@ -185,6 +185,16 @@ You can use the template below to add new entries.
 * Notes:
 * Last checked: 1/14/17
 
+### [curl](https://curl.haxx.se)
+* [x] GPG: [27EDEAF22F3ABCEB50DB9A125CC908FDB71E12C2](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x27EDEAF22F3ABCEB50DB9A125CC908FDB71E12C2)
+* [ ] Hash:
+* [x] HTTPS: Let's Encrypt [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=curl.haxx.se)
+* [ ] Server Version: Apache
+* [Download URL](https://curl.haxx.se/download/)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/14/17
+
 
 ---
 
