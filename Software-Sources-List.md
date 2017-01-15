@@ -171,7 +171,7 @@ You can use the template below to add new entries.
 * [x] HTTPS: DigiCert Inc [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=fedorahosted.org)
 * [ ] Server Version: Apache/2.2.15 (Red Hat)
 * [Download URL](https://fedorahosted.org/releases/c/r/cronie/)
-* Upstream Ticket
+* [Upstream Ticket](https://fedorahosted.org/cronie/ticket/24)
 * Notes:
 * Last checked: 1/14/17
 
