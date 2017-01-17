@@ -1,18 +1,39 @@
-Please add packages in an alphabetic order. If you update any information make sure to also change the date (MM/DD/YYYY) in the last entry. Only add **complete data sets** and only check the checkbox if the key/hash/ca/server **meets security standards (>2048bit/>sha256)**.
+## Contribution Guidelines
 
-You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the server version, then check if a server is vulnerable. Only check the checkbox if the server is not known to be vulnerable:
-* [apache 2.4](https://httpd.apache.org/security/vulnerabilities_24.html)
-* [apache 2.2](https://httpd.apache.org/security/vulnerabilities_22.html)
-* [nginx](https://nginx.org/en/security_advisories.html)
+Please add packages in an alphabetic order. Please **highlight** the weak security spots that needs to be fixed.
+If you update any information make sure to also change the date (MM/DD/YYYY) in the last entry. Only add **complete data sets** and only check the checkbox if the key/hash/ca/server **meets security standards described below**.
 
-Why we don't consider <1024bit (DSA) as valid GPG:
-* [Dealing with weakness in SHA-1](https://lwn.net/Articles/337745/)
-* [HOWTO prep for migration off of SHA-1 in OpenPGP](https://debian-administration.org/users/dkg/weblog/48)
+### Headline
+* Software Name
+* Link to upstream URL
+
+### GPG
+* Key Algorithm DSA/RSA1024/2048/4096
+* [Full Fingerprint](https://lkml.org/lkml/2016/8/15/445)
+* Multiple Keys can be listed
+* Why we don't consider <1024bit (DSA/RSA) as valid GPG:
+  * [Dealing with weakness in SHA-1](https://lwn.net/Articles/337745/)
+  * [HOWTO prep for migration off of SHA-1 in OpenPGP](https://debian-administration.org/users/dkg/weblog/48)
+
+### Hash
+* NONE/MD5/SHA1/SHA256/SHA512
+* Only SHA256 and SHA512 are considered secure
+
+### HTTPS
+* CA: Check the certificate in your browser
+* Check the [Grade of the **download Server**](https://www.ssllabs.com/ssltest/)
+
+### Server
+* You can use [this website](http://www.toolsvoid.com/httpheaders) to inspect the server version.
+* Only check the checkbox if the server is not known to be vulnerable:
+  * [apache 2.4](https://httpd.apache.org/security/vulnerabilities_24.html)
+  * [apache 2.2](https://httpd.apache.org/security/vulnerabilities_22.html)
+  * [nginx](https://nginx.org/en/security_advisories.html)
 
 You can use the template below to add new entries.
 
 ### [template]()
-* [ ] GPG: DSA/RSA1024/2048/4096 [Fingerprint](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
+* [ ] GPG: DSA/RSA1024/2048/4096 [Full Fingerprint](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
 * [ ] Hash: NONE/MD5/SHA1/SHA256/SHA512
 * [ ] HTTPS: CA [Grade X](https://www.ssllabs.com/ssltest/analyze.html?d=)
 * [ ] Server Version:
