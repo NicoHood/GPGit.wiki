@@ -1,6 +1,6 @@
-Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
-
 ## Contribution Guidelines
+
+Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
 
 ### OK/Status
 * Valid options: OK|NO
