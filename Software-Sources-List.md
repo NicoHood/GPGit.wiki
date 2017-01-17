@@ -46,7 +46,7 @@ If you update any information make sure to also change the date (MM/DD/YYYY) in 
 * [x] GPG: RSA4096 [97312D5EB9D7AE7D0BD4307351DAE9B7C1AE9161](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x97312D5EB9D7AE7D0BD4307351DAE9B7C1AE9161) 
 * [x] Hash: SHA512
 * [x] HTTPS: DigiCert Inc. [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=github.com)
-* [ ] Server Version: GitHub.com
+* [X] Server Version: GitHub.com
 * [Download URL](https://github.com/NicoHood/gpgit/releases)
 * Upstream Ticket
 * Notes:
@@ -178,7 +178,7 @@ If you update any information make sure to also change the date (MM/DD/YYYY) in 
 * [ ] GPG:
 * [ ] Hash:
 * [x] HTTPS: DigiCert Inc. [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=github.com)
-* [ ] Server Version: GitHub.com
+* [x] Server Version: GitHub.com
 * [Download URL](https://github.com/cracklib/cracklib/releases)
 * [Upstream Ticket](https://github.com/cracklib/cracklib/issues/11)
 * Notes:
