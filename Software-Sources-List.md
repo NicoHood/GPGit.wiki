@@ -9,8 +9,6 @@ Why we don't consider <1024bit (DSA) as valid GPG:
 * [Dealing with weakness in SHA-1](https://lwn.net/Articles/337745/)
 * [HOWTO prep for migration off of SHA-1 in OpenPGP](https://debian-administration.org/users/dkg/weblog/48)
 
-
-
 You can use the template below to add new entries.
 
 ### [template]()
