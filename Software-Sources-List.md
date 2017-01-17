@@ -52,11 +52,11 @@ If you update any information make sure to also change the date (MM/DD/YYYY) in 
 * Notes:
 * Last checked: 1/17/2017
 
----
-
 # Index
 * [A](#a)
 * [B](#b)
+* [C](#c)
+* [D](#d)
 
 ## A
 
