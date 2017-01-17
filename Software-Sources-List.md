@@ -12,14 +12,26 @@ Why we don't consider <1024bit (DSA) as valid GPG:
 You can use the template below to add new entries.
 
 ### [template]()
-* [ ] GPG: [](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
-* [ ] Hash:
-* [ ] HTTPS: [Grade X](https://www.ssllabs.com/ssltest/analyze.html?d=)
+* [ ] GPG: DSA/RSA1024/2048/4096 [Fingerprint](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) 
+* [ ] Hash: NONE/MD5/SHA1/SHA256/SHA512
+* [ ] HTTPS: CA [Grade X](https://www.ssllabs.com/ssltest/analyze.html?d=)
 * [ ] Server Version:
 * [Download URL]()
 * Upstream Ticket
 * Notes:
 * Last checked: 
+
+Here is a sample for the gpgit software:
+
+### [gpgit](https://github.com/NicoHood/gpgit)
+* [x] GPG: RSA4096 [97312D5EB9D7AE7D0BD4307351DAE9B7C1AE9161](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x97312D5EB9D7AE7D0BD4307351DAE9B7C1AE9161) 
+* [x] Hash: SHA512
+* [x] HTTPS: DigiCert Inc. [Grade A+](https://www.ssllabs.com/ssltest/analyze.html?d=github.com)
+* [ ] Server Version: GitHub.com
+* [Download URL](https://github.com/NicoHood/gpgit/releases)
+* Upstream Ticket
+* Notes:
+* Last checked: 1/17/2017
 
 ---
 
