@@ -1,6 +1,6 @@
-Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
-
 ## Contribution Guidelines
+
+Please add packages in an alphabetic order into the correct repository ([core], [extra], [community], [multilib]). Please **highlight** the weak security spots that needs to be fixed.
 
 ### OK/Status
 * Valid options: OK|NO
@@ -12,10 +12,9 @@ Please add packages in an alphabetic order into the correct repository ([core], 
 * Name links to the entry in the [software sources list](Software-Sources-List#template)
 
 ### GPG
-* Valid options: OK|NO|WEAK|AVAIL|MULTI
-* MULTI is used when multiple keys are available
+* Valid options: OK|NO|WEAK|AVAIL
 * OK|WEAK indicates the weakest security of multiple keys
-* RSA 1024 keys are considered **WEAK**
+* DSA/RSA 1024 keys are considered **WEAK**
 
 ### HASH
 * Valid options: SKIP|MD5|SHA1|SHA256|SHA384|SHA512|AVAIL
