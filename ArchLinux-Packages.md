@@ -54,7 +54,7 @@ Notes may **not** contain redundant information that can be found in the [softwa
 ### [Repository]
 | OK | Package | GPG | HASH | HTTPS | Reproducible | Notes |
 |-----------------|-------------------------|-----|--------|-------|---------------|-------|
-| [**NO**](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/template) | [template](Software-Sources-List#template) | **NO** | SHA256 | OK | NA | **Short Git Hash** |
+| [**NO**](https://git.archlinux.org/svntogit/packages.git/tree/trunk/PKGBUILD?h=packages/template) | [template](Software-Sources-List#template) | [RSA4096](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x)<br>[**RSA1024**](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0x) | **MD5**<br>SHA512 | HTTPS<br>**Available**<br>Local<br>**Offline**<br>**HTTP** | NA | **Short Git Hash** |
 
 ## Archlinux Packages
 
