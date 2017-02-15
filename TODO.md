@@ -36,3 +36,4 @@
 * [icu](https://ssl.icu-project.org/trac/ticket/12871)
 * https://bugs.erlang.org/browse/ERL-291
 * https://github.com/shimmerproject/pidgin-elementary/issues/2
+* https://github.com/arangodb/arangodb/issues/2312
