@@ -37,3 +37,4 @@
 * https://bugs.erlang.org/browse/ERL-291
 * https://github.com/shimmerproject/pidgin-elementary/issues/2
 * https://github.com/arangodb/arangodb/issues/2312
+* https://github.com/CellarD0-0r/whatever/issues/1
