@@ -8,6 +8,7 @@
 * https://www.qubes-os.org/doc/verifying-signatures/
 * https://developers.google.com/web/fundamentals/security/encrypt-in-transit/why-https
 * https://security.googleblog.com/2017/02/announcing-first-sha1-collision.html
+* https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/torres-arias
 
 ### Security Incidents
 * [Backdoored Linux Mint, and the Perils of Checksums](https://micahflee.com/2016/02/backdoored-linux-mint-and-the-perils-of-checksums/)
