@@ -7,6 +7,7 @@
 * https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work
 * https://www.qubes-os.org/doc/verifying-signatures/
 * https://developers.google.com/web/fundamentals/security/encrypt-in-transit/why-https
+* https://security.googleblog.com/2017/02/announcing-first-sha1-collision.html
 
 ### Security Incidents
 * [Backdoored Linux Mint, and the Perils of Checksums](https://micahflee.com/2016/02/backdoored-linux-mint-and-the-perils-of-checksums/)
